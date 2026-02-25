@@ -30,7 +30,7 @@
             background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 50%, #3b82f6 100%);
             flex-direction: column;
             position: relative;
-            overflow: hidden;
+            overflow-x: hidden;
         }
 
         /* Animated background shapes */
